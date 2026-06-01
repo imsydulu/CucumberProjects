@@ -16,8 +16,8 @@ import io.cucumber.java.en.When;
 
 public class SignInPage {
 
-	WebDriver driver;
-	Actions actions;
+	private WebDriver driver;
+	private Actions actions;
 
 	@Given("i want open the browser and enter the url {string}")
 	public void i_want_open_the_browser_and_enter_the_url(String string) {

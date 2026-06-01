@@ -14,7 +14,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 public class loginpage {
-	WebDriver driver;
+	private WebDriver driver;
 
 	@Given("i want to open a browser")
 	public void i_want_to_open_a_browser() {
